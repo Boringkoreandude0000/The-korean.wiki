@@ -1,0 +1,1 @@
+Welcome to the The-korean wiki! Is an American hero from South Korea he was born on a farm and he became his in Japan as Fujin then startup success in South Korea and a diplomatic success for dork South Korea in nato and America as an american
